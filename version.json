@@ -1,12 +1,26 @@
 {
-  "version": "0.29.92",
+  "version": "0.29.93",
   "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
   "file": "latest.json",
-  "archive": "versions/V0.29.92.json",
-  "sha256": "0591a85ed830eb2aa50c4449ebd583e2c20b70f16c2d9787deaa9063cb34677b",
+  "archive": "versions/V0.29.93.json",
+  "sha256": "f3ef6806dbec99d05fb8c82e24670b6b062d18cb899aacc4d3027db03267bdbc",
   "changes": [
-    "新档随机生成常规赛和小组赛历史战绩时，校验 CTE 是否仍有晋级机会。",
-    "开局瑞士轮和淘汰赛加入保护，优先遵守指定赛果和无赛期。",
-    "旧档保留原有算法，开局后的比赛正常结算。"
+    "系统更新页支持启动后检查版本、手动检查和查看更新日志。",
+    "安装前校验文件并备份当前脚本与当前终端存档。",
+    "支持选择历史版本回退，缺少写入接口时可下载后手动导入。"
+  ],
+  "history": [
+    {
+      "version": "0.29.92",
+      "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
+      "file": "latest.json",
+      "archive": "versions/V0.29.92.json",
+      "sha256": "0591a85ed830eb2aa50c4449ebd583e2c20b70f16c2d9787deaa9063cb34677b",
+      "changes": [
+        "新档随机生成常规赛和小组赛历史战绩时，校验 CTE 是否仍有晋级机会。",
+        "开局瑞士轮和淘汰赛加入保护，优先遵守指定赛果和无赛期。",
+        "旧档保留原有算法，开局后的比赛正常结算。"
+      ]
+    }
   ]
 }
