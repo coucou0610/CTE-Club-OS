@@ -1,66 +1,66 @@
 {
-  "version": "0.29.95",
-  "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
-  "file": "latest.json",
-  "archive": "versions/V0.29.95.json",
-  "sha256": "e0e2556fd40bd344969b20c70347c1584568d0c2fd415748c6f60daf4f0ffac2",
-  "changes": [
-    "每次终端启动后自动检查一次，取消定时检查及切回页面时的补查。",
-    "保留手动检查、更新红点与安装确认。"
-  ],
-  "history": [
-    {
-      "version": "0.29.94",
-      "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
-      "file": "latest.json",
-      "archive": "versions/V0.29.94.json",
-      "sha256": "191d1418e2f8a982127d62e56387f95dbe564ca39978e93247d76dfb432083cd",
-      "changes": [
-        "启动和前台每 30 分钟自动检查，发现新版时在悬浮入口、系统设置和更新页入口亮红点。",
-        "按 GitHub 最新提交编号读取版本清单和脚本，主渠道不可用时自动切换至 Raw。",
-        "显示检查时间、来源和失败原因，避免将滞后的旧清单误作最新版本。",
-        "更新日志、历史版本和备份管理可折叠，回退前增加风险确认。"
-      ]
-    },
-    {
-      "version": "0.29.93",
-      "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
-      "file": "latest.json",
-      "archive": "versions/V0.29.93.json",
-      "sha256": "f3ef6806dbec99d05fb8c82e24670b6b062d18cb899aacc4d3027db03267bdbc",
-      "changes": [
-        "系统更新页支持启动后检查版本、手动检查和查看更新日志。",
-        "安装前校验文件并备份当前脚本与当前终端存档。",
-        "支持选择历史版本回退，缺少写入接口时可下载后手动导入。"
-      ]
-    },
-    {
-      "version": "0.29.92",
-      "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
-      "file": "latest.json",
-      "archive": "versions/V0.29.92.json",
-      "sha256": "0591a85ed830eb2aa50c4449ebd583e2c20b70f16c2d9787deaa9063cb34677b",
-      "changes": [
-        "新档随机生成常规赛和小组赛历史战绩时，校验 CTE 是否仍有晋级机会。",
-        "开局瑞士轮和淘汰赛加入保护，优先遵守指定赛果和无赛期。",
-        "旧档保留原有算法，开局后的比赛正常结算。"
-      ]
-    }
-    {
-      "version": "0.30.10",
-      "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
-      "file": "latest.json",
-      "archive": "versions/V0.30.10.json",
-      "sha256": "f6990b04ca4816c7f852170f4fa718615862b3dc4c451edd0bbf03228c526925",
-      "changes": [
-        "优化云酒馆兼容性及终端图标显示。",
-        "优化移动端窗口及主界面布局。",
-        "优化存档隔离及数据持久化机制。",
-        "完善朋友圈独立互动及背景配色。",
-        "完善微博关注功能及账号基础数据。",
-       "新增微博独立生成动态及评论互动。",
-        "丰富电竞社区生态并优化相关提示词。"
-      ]
-    }
-  ]
+    "version":  "0.30.10",
+    "scriptId":  "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
+    "file":  "latest.json",
+    "archive":  "versions/V0.30.10.json",
+    "sha256":  "f6990b04ca4816c7f852170f4fa718615862b3dc4c451edd0bbf03228c526925",
+    "changes":  [
+                    "优化云酒馆兼容性及终端图标显示。",
+                    "优化移动端窗口及主界面布局。",
+                    "优化存档隔离及数据持久化机制。",
+                    "完善朋友圈独立互动及背景配色。",
+                    "完善微博关注功能及账号基础数据。",
+                    "新增微博独立生成动态及评论互动。",
+                    "丰富电竞社区生态并优化相关提示词。"
+                ],
+    "history":  [
+                    {
+                        "version":  "0.29.95",
+                        "scriptId":  "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
+                        "file":  "latest.json",
+                        "archive":  "versions/V0.29.95.json",
+                        "sha256":  "e0e2556fd40bd344969b20c70347c1584568d0c2fd415748c6f60daf4f0ffac2",
+                        "changes":  [
+                                        "每次终端启动后自动检查一次，取消定时检查及切回页面时的补查。",
+                                        "保留手动检查、更新红点与安装确认。"
+                                    ]
+                    },
+                    {
+                        "version":  "0.29.94",
+                        "scriptId":  "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
+                        "file":  "latest.json",
+                        "archive":  "versions/V0.29.94.json",
+                        "sha256":  "191d1418e2f8a982127d62e56387f95dbe564ca39978e93247d76dfb432083cd",
+                        "changes":  [
+                                        "启动和前台每 30 分钟自动检查，发现新版时在悬浮入口、系统设置和更新页入口亮红点。",
+                                        "按 GitHub 最新提交编号读取版本清单和脚本，主渠道不可用时自动切换至 Raw。",
+                                        "显示检查时间、来源和失败原因，避免将滞后的旧清单误作最新版本。",
+                                        "更新日志、历史版本和备份管理可折叠，回退前增加风险确认。"
+                                    ]
+                    },
+                    {
+                        "version":  "0.29.93",
+                        "scriptId":  "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
+                        "file":  "latest.json",
+                        "archive":  "versions/V0.29.93.json",
+                        "sha256":  "f3ef6806dbec99d05fb8c82e24670b6b062d18cb899aacc4d3027db03267bdbc",
+                        "changes":  [
+                                        "系统更新页支持启动后检查版本、手动检查和查看更新日志。",
+                                        "安装前校验文件并备份当前脚本与当前终端存档。",
+                                        "支持选择历史版本回退，缺少写入接口时可下载后手动导入。"
+                                    ]
+                    },
+                    {
+                        "version":  "0.29.92",
+                        "scriptId":  "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
+                        "file":  "latest.json",
+                        "archive":  "versions/V0.29.92.json",
+                        "sha256":  "0591a85ed830eb2aa50c4449ebd583e2c20b70f16c2d9787deaa9063cb34677b",
+                        "changes":  [
+                                        "新档随机生成常规赛和小组赛历史战绩时，校验 CTE 是否仍有晋级机会。",
+                                        "开局瑞士轮和淘汰赛加入保护，优先遵守指定赛果和无赛期。",
+                                        "旧档保留原有算法，开局后的比赛正常结算。"
+                                    ]
+                    }
+                ]
 }
