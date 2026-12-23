@@ -1,14 +1,24 @@
 {
-  "version": "0.33.9",
+  "version": "0.33.10",
   "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
   "file": "latest.json",
-  "archive": "versions/V0.33.9.json",
-  "sha256": "b95bf1d0c5ff4be161b5a4ff393ae128ec8aedf2472d2bd9c40914933b7f52ec",
+  "archive": "versions/V0.33.10.json",
+  "sha256": "9b13921e1db845424cf3ecbfc7223330f12c59e4c502870985f3462f1e4bd026",
   "changes": [
-    "精简微博、朋友圈、即时通讯、转账红包及日程检查提示词，保留原有功能规则。",
-    "删除每日行程末尾的训练强度说明，不新增替代提示词。"
+    "修复人物头像好感度红点已读判断，统一压缩标记比较逻辑，保留原有好感记录及未读通知。"
   ],
   "history": [
+    {
+      "version": "0.33.9",
+      "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
+      "file": "latest.json",
+      "archive": "versions/V0.33.9.json",
+      "sha256": "b95bf1d0c5ff4be161b5a4ff393ae128ec8aedf2472d2bd9c40914933b7f52ec",
+      "changes": [
+        "精简微博、朋友圈、即时通讯、转账红包及日程检查提示词，保留原有功能规则。",
+        "删除每日行程末尾的训练强度说明，不新增替代提示词。"
+      ]
+    },
     {
       "version": "0.33.8",
       "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
