@@ -1,14 +1,28 @@
 {
-  "version": "0.33.11",
+  "version": "0.33.17",
   "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
   "file": "latest.json",
-  "archive": "versions/V0.33.11.json",
-  "sha256": "f299d440e4fe09bcfe3a6c802e1f6eb2508712ea6b9715a74d4ce1cee2ee9bad",
+  "archive": "versions/V0.33.17.json",
+  "sha256": "14db1a5ad383166c64896061e4d259118b9ff7190cd4e791edd92408de30e1a5",
   "changes": [
-    "休息日动态注入自由安排日程规则，过滤集体训练、训练赛及集体复盘，保留正式赛事及必要出行。",
-    "训练日及比赛日不新增提示词，不删除原始日程记录。"
+    "普通剧情微博每轮生成1～3条原创动态，重大事件或时间大幅推进时3～6条；朋友圈自然生成0～2条，保留自主发布。",
+    "修复微博点赞解析及高热度点赞统计，兼容旧数据。",
+    "其他战队资料按公开行程和剧情关键词按需注入。",
+    "悬浮徽章分层透明度优化。",
+    "优化日程更新提示词，保留微博及朋友圈消息中心已读标记。"
   ],
   "history": [
+    {
+      "version": "0.33.11",
+      "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
+      "file": "latest.json",
+      "archive": "versions/V0.33.11.json",
+      "sha256": "f299d440e4fe09bcfe3a6c802e1f6eb2508712ea6b9715a74d4ce1cee2ee9bad",
+      "changes": [
+        "休息日动态注入自由安排日程规则，过滤集体训练、训练赛及集体复盘，保留正式赛事及必要出行。",
+        "训练日及比赛日不新增提示词，不删除原始日程记录。"
+      ]
+    },
     {
       "version": "0.33.10",
       "scriptId": "ddb42b53-7cea-4b4d-8f40-9f6dc2d630e4",
